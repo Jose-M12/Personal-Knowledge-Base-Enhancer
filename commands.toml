@@ -1,0 +1,16 @@
+[query]
+prompt = "Search and summarize notes related to {topic} from the files in this directory."
+
+[update]
+prompt = "Update file {file} with these changes: {changes}. Preview edits first."
+tools = ["edit", "write-file"]
+
+[organize]
+prompt = "Suggest organization for notes in category {category}, e.g., new subdirs or renames."
+
+[research]
+prompt = "Search Google for {query} and summarize results relevant to the knowledge base."
+tools = ["google_search"]
+
+[faq]
+prompt = "Answer {question} as if querying a custom FAQ/wiki from the files here. Be conversational."
